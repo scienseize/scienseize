@@ -1,26 +1,43 @@
 
-**CS / Data Science Student · Builder**
+**Bill C. Alcantara · AI Engineer in Manila**
 
-I build AI applications that solve real problems: civic tech, clinical triage, speech coaching, and ML-systems research. I like taking a project all the way through, from the model to the API to the interface people actually use.
+I build AI applications end to end, then take them apart. Senior CS student (Data Science) at iACADEMY, working with a small team of friends at [Kitchen](https://github.com/kitchen-station). Most of my work sits where machine learning meets real users: civic tech, clinical triage, speech coaching, and ML-systems research.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=21F74D&center=true&width=435&lines=Building+AI+apps+end+to+end;Profiling+transformer+energy)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=21F74D&center=true&width=435&lines=Building+AI+apps+end+to+end;Profiling+transformer+energy;Shipping+APIs+and+evals)](https://git.io/typing-svg)
+
+[Website](https://billalcantara.me) · [LinkedIn](https://www.linkedin.com/in/billalc) · [X](https://x.com/scienseize)
 
 ---
 
-## Notable Projects
+## Recognition
 
-**[Lakad](https://github.com/garcieee/LKD)**, Team *Lakad Kinetic Development*: winner at the **5th Poland–Philippines IT Business Summit Hackathon** (Oct 2026)
+- **Best Paper** and **Student Best Paper Presentation**, I-RISE Conference 2026 (Nov 2026), for my thesis on transformer energy consumption
+- **Winner**, 5th Poland–Philippines IT Business Summit Hackathon (Oct 2026), team *Lakad Kinetic Development*
+- **Third Prize, Philippines**, Huawei ICT Competition 2025–2026, Computing Track (Dec 2025)
+- **Student Best Paper Presentation**, I-RISE Conference 2025 (Nov 2025), for *Quantifying Semiotic Validity*
+- **Grand Prize, Global Finals** (Shenzhen), Huawei ICT Competition 2024–2025, Cloud Track (May 2025), after winning the National and Regional (Kuala Lumpur) Finals
 
-Walking navigation and crowd reporting for Makati. Commuters get routes that avoid reported hazards, file geotagged AR photo reports (faces are blurred on the server), and send SOS videos. The city triages everything in a ranked ticket queue with live traffic and forecast foot-traffic layers.
+---
 
-`Flutter` · `FastAPI` · `React + TypeScript` · `Mapbox` · `SQLite`
+## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [BioSentry Intelligence](https://github.com/garcieee/BioSentry-Intelligence) | Early-warning dashboard for Philippine hospital wards. It ranks patients by NEWS2 so clinicians know who to see first, with per-clinician access and audited views | FastAPI · React · TypeScript |
-| [PalmCards](https://github.com/scienseize/Palmcards) | Gesture-controlled editor and speech-rehearsal mirror. Edit notes with hand gestures, rewrite tone or length with an LLM, then get feedback on pace, fillers, gaze and posture | MediaPipe · Ollama · Claude API |
-| [Energy Anatomy](https://github.com/scienseize/energy-anatomy) | Thesis research: roofline-based energy profiling of transformer components (Pythia 160M–6.9B on a T4), plus an evaluation of energy-saving substitutions | PyTorch · Zeus · NVML |
-| [Learning Readiness Predictor](https://github.com/scienseize/learning-readiness-predictor) | Regression model that predicts student reading scores from background factors, served through a Streamlit app | scikit-learn · pandas · Streamlit |
+| [Energy Anatomy](https://github.com/scienseize/energy-anatomy) | Thesis: where the energy goes when a transformer pretrains. Profiles each component across Pythia 160M–6.9B on a T4; a memory-efficient attention kernel saved up to 41.5% of model energy without changing what the model computes | PyTorch · Zeus · NVML |
+| [Lakad](https://github.com/garcieee/LKD) | Walking navigation and crowd reporting for Makati. Routes avoid reported hazards, commuters file geotagged AR photo reports (faces blurred server-side) and SOS videos, and the city triages it all in a ranked ticket queue | Flutter · FastAPI · React · Mapbox |
+| [BioSentry Intelligence](https://github.com/kitchen-station/BioSentry-Intelligence) | Early-warning dashboard for Philippine hospital wards. Ranks patients by NEWS2 with audited access, plus a [ward simulator](https://github.com/kitchen-station/biosentry-ward-sim) that runs a synthetic hospital in the browser | FastAPI · React · TypeScript |
+| [PalmCards](https://github.com/scienseize/Palmcards) | Gesture-controlled editor and rehearsal mirror. Edit notes with your hands, then rehearse out loud and get feedback on pace, fillers, pauses and gaze. Runs offline on a Mac | MediaPipe · Ollama · Claude API |
+| [Hexagames](https://github.com/scienseize/pickup-rotation) | Fair rotation, live scoreboard and player stats for pick-up basketball nights. Syncs across laptops and keeps working offline. Used every game night | Cloudflare Workers · D1 · JavaScript |
+| Semiotic Validity | Paper proposing the Semantic Depth Index: does a vector search keep the meaning, or only the match? Framework for comparing seven embedding models on FAISS and Pinecone | FAISS · Pinecone · Sentence-BERT |
+
+---
+
+## Experience & Leadership
+
+- **Sales Analytics and Process Optimization Intern**, Nestlé Philippines (Sep–Dec 2025)
+- **Data Analytics Fellow**, Eskwelabs (Jan–Apr 2023)
+- **Vice President, Internal**, iMPACT, iACADEMY's humanitarian and community development org (2026–now)
+- **Sports Manager**, iACADEMY Sports Organization (2026–now)
 
 ---
 
@@ -39,8 +56,10 @@ Walking navigation and crowd reporting for Makati. Commuters get routes that avo
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
 
 **Frontend**
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
