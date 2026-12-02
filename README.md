@@ -9,16 +9,6 @@ I build AI applications end to end, then take them apart. Senior CS student (Dat
 
 ---
 
-## Recognition
-
-- **Best Paper** and **Student Best Paper Presentation**, I-RISE Conference 2026 (Nov 2026), for my thesis on transformer energy consumption
-- **Winner**, 5th Poland–Philippines IT Business Summit Hackathon (Oct 2026), team *Lakad Kinetic Development*
-- **Third Prize, Philippines**, Huawei ICT Competition 2025–2026, Computing Track (Dec 2025)
-- **Student Best Paper Presentation**, I-RISE Conference 2025 (Nov 2025), for *Quantifying Semiotic Validity*
-- **Grand Prize, Global Finals** (Shenzhen), Huawei ICT Competition 2024–2025, Cloud Track (May 2025), after winning the National and Regional (Kuala Lumpur) Finals
-
----
-
 ## Projects
 
 | Project | What it does | Built with |
@@ -29,15 +19,6 @@ I build AI applications end to end, then take them apart. Senior CS student (Dat
 | [PalmCards](https://github.com/scienseize/Palmcards) | Gesture-controlled editor and rehearsal mirror. Edit notes with your hands, then rehearse out loud and get feedback on pace, fillers, pauses and gaze. Runs offline on a Mac | MediaPipe · Ollama · Claude API |
 | [Hexagames](https://github.com/scienseize/pickup-rotation) | Fair rotation, live scoreboard and player stats for pick-up basketball nights. Syncs across laptops and keeps working offline. Used every game night | Cloudflare Workers · D1 · JavaScript |
 | Semiotic Validity | Paper proposing the Semantic Depth Index: does a vector search keep the meaning, or only the match? Framework for comparing seven embedding models on FAISS and Pinecone | FAISS · Pinecone · Sentence-BERT |
-
----
-
-## Experience & Leadership
-
-- **Sales Analytics and Process Optimization Intern**, Nestlé Philippines (Sep–Dec 2025)
-- **Data Analytics Fellow**, Eskwelabs (Jan–Apr 2023)
-- **Vice President, Internal**, iMPACT, iACADEMY's humanitarian and community development org (2026–now)
-- **Sports Manager**, iACADEMY Sports Organization (2026–now)
 
 ---
 
